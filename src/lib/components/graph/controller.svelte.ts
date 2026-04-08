@@ -244,6 +244,7 @@ export class GraphController {
     insertItem(obj: SimObj, parent?: SimObj) {
         if (this.objs.has(obj.id)) {
             console.log(`Id conflict : ${obj.id}. Ignoring the entry.`, this.objs);
+            return;
         } else {
 
 
